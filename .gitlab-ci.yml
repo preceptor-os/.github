@@ -1,0 +1,13 @@
+stages:
+  - validate
+
+validate_profile:
+  stage: validate
+  image:
+    name: alpine:3.20
+    pull_policy: [if-not-present, always]
+  script:
+    - test -f profile/README.md
+    - test -f assets/preceptor-logo-512.png
+    - '! grep -rnE "192\.168\.[0-9]+\.[0-9]+" profile/'
+    - echo "Org profile validated"
