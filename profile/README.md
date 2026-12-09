@@ -41,7 +41,7 @@
 | :--- | :--- | :--- | :--- |
 | [**`preceptor-cve-center`**](https://github.com/preceptor-os/preceptor-cve-center) | Native Security, CVE, CISA KEV, Electron EOL, RAM Drift & Boot-Health audit engine with zero-injection Polkit upgrade helpers | Rust (`Full RELRO`) + Qt6 · **MIT** | [`Releases`](https://github.com/preceptor-os/preceptor-cve-center/releases) · `preceptor-cve-center self-check` |
 | [**`deepevil`**](https://github.com/preceptor-os/deepevil) | Sovereign desktop AI research engine with 7-pole worldwide federation, embedded `llama-server`, Lightpanda SPA reader, and zero-ABI `node:sqlite` + FTS5 | Rust / Tauri v2 + Node 22 · **Apache-2.0** | [`Releases`](https://github.com/preceptor-os/deepevil/releases) (`AppImage`, `.deb`, `PKGBUILD`, `.msi`, `.dmg`) |
-| [**`turcopoles`**](https://github.com/preceptor-os/turcopoles) | Local-first AI meeting recorder and transcription desktop app with zero bots and Beaucéant branding (sovereign MIT fork of `FrigadeHQ/yogurt`) | Electron + Rust Native Helpers · **MIT** | [`Releases`](https://github.com/preceptor-os/turcopoles/releases) (`latest-linux.yml`, `latest-mac.yml`, `latest.yml`) |
+| [**`turcopoles`**](https://github.com/preceptor-os/turcopoles) | Local-first AI meeting recorder and transcription desktop app with zero bots and Beaucéant branding (independent MIT fork of [`FrigadeHQ/yogurt`](https://github.com/FrigadeHQ/yogurt) by [Frigade](https://frigade.com)) | Electron + Rust Native Helpers · **MIT** | [`Releases`](https://github.com/preceptor-os/turcopoles/releases) (`latest-linux.yml`, `latest-mac.yml`, `latest.yml`) |
 
 ---
 
