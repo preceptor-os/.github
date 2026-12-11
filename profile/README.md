@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/preceptor-os/.github/main/assets/preceptor-logo-512.png" alt="Preceptor OS Emblem L1" width="120" height="120" />
+  <img src="https://raw.githubusercontent.com/preceptor-os/.github/main/assets/preceptor-logo-512.png?v=m04b" alt="Preceptor OS Official 3D Emblem (M04-B)" width="136" height="136" />
   <h1>Preceptor OS</h1>
   <p><strong>Ordo Preceptoris · Sovereign AI Engineering &amp; Workstation Linux Distribution</strong></p>
 
@@ -16,6 +16,9 @@
     <a href="https://github.com/preceptor-os/turcopoles">
       <img src="https://img.shields.io/badge/Turcopoles-MIT_Sovereign_Fork-282C35?style=for-the-badge&logo=electron&logoColor=white" alt="Turcopoles Repository" />
     </a>
+    <a href="https://github.com/sponsors/eriktonon">
+      <img src="https://img.shields.io/badge/Sponsor-GitHub_Sponsors-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="GitHub Sponsors" />
+    </a>
   </p>
 
   <p>
@@ -31,7 +34,7 @@
 
 > **Official Reference & Update Hub**
 > This GitHub organization hosts the open-source native tools, desktop applications, and verified release endpoints shipped with **Preceptor OS**.
-> Signed Gold ISOs (`v1.6.0 "Ordo"`), hardware compatibility notes, and SHA-256 verification manifests are published at [preceptor.eriktonon.com](https://preceptor.eriktonon.com).
+> Signed Gold ISOs (`v1.6.1 "Ordo"`), hardware compatibility notes, and SHA-256 verification manifests are published at [preceptor.eriktonon.com](https://preceptor.eriktonon.com).
 
 ---
 
@@ -53,13 +56,13 @@
 
 ---
 
-## Cryptographic Verification (`Preceptor OS v1.6.0 "Ordo"`)
+## Cryptographic Verification (`Preceptor OS v1.6.1 "Ordo"`)
 
 Always verify the official ISO checksum before flashing media:
 
 ```bash
-# Official sanitized public edition (v1.6.0 "Ordo", 5.66 GiB)
-echo "077e756fba35a5e2edd8e5345950566542e13dbf3123a641d406c75a1590dd52  preceptor-os-1.6.0-x86_64.iso" \
+# Official sanitized public edition (v1.6.1 "Ordo", 5.93 GiB)
+echo "fa87105e70b2f7dd968c7f228af0c675e462c0629b097f26f24abd39655edddf  preceptor-os-1.6.1-x86_64.iso" \
   | sha256sum -c -
 ```
 
