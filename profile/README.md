@@ -70,9 +70,11 @@ Download links and release notes: [https://preceptor.eriktonon.com](https://prec
 
 ---
 
-## Voluntary Support (Crypto)
+## Sponsor & Voluntary Support
 
-Preceptor OS and its open-source tooling are distributed free of charge with zero telemetry. Voluntary contributions help fund build runners, bare-metal hardware testing, and mirror bandwidth:
+Preceptor OS and its open-source tooling are distributed free of charge with zero telemetry. Voluntary sponsorships help fund build runners, bare-metal hardware testing, and mirror bandwidth:
+
+- **GitHub Sponsors (Official):** [https://github.com/sponsors/eriktonon](https://github.com/sponsors/eriktonon)
 
 | Network | Address |
 | :--- | :--- |
